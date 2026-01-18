@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+
+# Playwright generated files
+playwright-report/
+test-results/
+*.log
+.env
+
+# Optional: OS or editor files
+.DS_Store
+Thumbs.db
+.vscode/
